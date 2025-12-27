@@ -1,0 +1,2 @@
+Hello Java World, this data written Using Byte Stream
+JAVA ♥ Unicode Text

@@ -1,0 +1,4 @@
+Hello JAVA
+This File is Written Using FileWriter.
+Character Streams Supports Unicode.
+I ♥ JAVA Programming 
